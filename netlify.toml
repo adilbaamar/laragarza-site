@@ -1,0 +1,39 @@
+[build]
+  command = "node build.mjs"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Anciennes adresses du site WordPress de laragarza.com
+[[redirects]]
+  from = "/vendeurs/*"
+  to = "/vendre"
+  status = 301
+[[redirects]]
+  from = "/acheteurs/*"
+  to = "/acheter"
+  status = 301
+[[redirects]]
+  from = "/proprietes/*"
+  to = "/ventes"
+  status = 301
+[[redirects]]
+  from = "/temoignages/*"
+  to = "/"
+  status = 301
+[[redirects]]
+  from = "/en/sellers/*"
+  to = "/en/vendre"
+  status = 301
+[[redirects]]
+  from = "/en/buyers/*"
+  to = "/en/acheter"
+  status = 301
+[[redirects]]
+  from = "/en/properties/*"
+  to = "/en/ventes"
+  status = 301
+
+[functions]
+  directory = "netlify/functions"

@@ -1,0 +1,8 @@
+[
+  { "id": "18301824", "status": "vente", "type": "condo", "price": 325999, "address": "3480 rue Simpson, app. 410", "city": "Montréal (Ville-Marie)", "secteur": "Centre-ville", "bedrooms": 2, "bathrooms": 1, "powderRooms": 1, "area": null,
+    "photos": ["https://blob.source.immo/pic/lis-fDeC7zhJN0K_QPUMSJhhqQ-v1-md.jpg"],
+    "description": { "fr": "Condo de deux chambres au centre-ville de Montréal, à quelques pas du Golden Square Mile, de l'Université McGill et de la rue Sherbrooke.", "en": "Two-bedroom condo in downtown Montréal, steps from the Golden Square Mile, McGill University and Sherbrooke Street.", "es": "Condominio de dos habitaciones en el centro de Montreal, a pasos del Golden Square Mile, de la Universidad McGill y de la calle Sherbrooke." }, "sample": true },
+  { "id": "28218496", "status": "location", "type": "condo", "price": 1948, "address": "1288 av. des Canadiens-de-Montréal, app. 2713", "city": "Montréal (Ville-Marie)", "secteur": "Centre-ville", "bedrooms": 1, "bathrooms": 1, "powderRooms": 0, "area": null,
+    "photos": ["https://blob.source.immo/pic/lis-VbSoj9rbiE-00LQI-iqmXg-v1-md.jpg"],
+    "description": { "fr": "Condo d'une chambre au 27e étage, en plein cœur du centre-ville, à côté du Centre Bell et relié au Montréal souterrain.", "en": "One-bedroom condo on the 27th floor in the heart of downtown, next to the Bell Centre and connected to the underground city.", "es": "Condominio de una habitación en el piso 27, en pleno centro, junto al Centre Bell y conectado a la ciudad subterránea." }, "sample": true }
+]
